@@ -156,7 +156,7 @@ const modal = document.getElementById("modal");
 const cerrarModal = document.getElementById("cerrar-modal");
 
 btnAgregar.addEventListener("click", () => {
-  formContainer.classList.toggle("hidden");
+  //formContainer.classList.toggle("hidden");
   modal.classList.remove("hidden");
 });
 
@@ -168,8 +168,8 @@ form.addEventListener("submit", (e) => {
   const email = document.getElementById("email").value.trim();
 
   if (!nombre || !username || !email) {
-    return mostrarError("Todos los campos son obligatorios");
-  }
+    return mostrarError("Todos los campos son obligatorios")
+  };
 
   const nuevoUsuario = {
     id: Date.now(),
